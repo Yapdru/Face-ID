@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Face ID MAX · 3D preview</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;padding:24px 18px;max-width:560px;background:radial-gradient(circle at 50% 34%,#164171,#071325 63%) fixed;color:#effaff;font:16px/1.5 system-ui;text-align:center}
+a{color:#a3dbff;display:block;text-align:left;text-decoration:none}h1{letter-spacing:-1.5px;margin-bottom:0}p{color:#bfd3e4;margin:8px auto 20px}
+canvas{border-radius:32px;border:1px solid #88dfff44;display:block;width:min(100%,55vh);margin:auto;background:#04112788;touch-action:none}button{font:600 16px system-ui;border:0;background:#6aedd7;color:#071325;padding:14px 22px;border-radius:25px;margin:6px}button+button{background:#254668;color:white}small{display:block;color:#b2c9df;margin:14px auto;max-width:400px}video{position:absolute;width:1px;opacity:0}
+</style></head><body>
+<a href="./">‹ Face ID MAX</a><h1>3D face preview</h1>
+<p id="status" role="status">Face forward and keep your whole face in view.</p>
+<video muted playsinline></video><canvas width="700" height="700" aria-label="Face scan and rotatable 3D mesh"></canvas>
+<p><button id="go">Open camera</button><button id="clear" hidden>Clear</button></p>
+<small>This demo estimates depth from your camera. MediaPipe loads from jsDelivr. Frames stay on this device. Clear or leave to discard the mesh. This preview does not verify identity.</small>
+<script src="mesh.js"></script></body></html>

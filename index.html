@@ -929,6 +929,7 @@
 
     <div id="start">
       <button onclick="start()">📷 Scan</button>
+      <button onclick="location.href='mesh.html'" style="margin-top:12px">3D face preview</button>
     </div>
 
     <div id="main" class="hidden">
@@ -992,7 +993,6 @@
       loadStreak();
       upd();
       pins();
-      if(!Object.keys(u).length)setTimeout(()=>{start();document.getElementById('name').focus()},300);
     });
 
     document.getElementById('sun').addEventListener('click',()=>{
